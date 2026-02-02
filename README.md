@@ -55,7 +55,7 @@ Resello automates the appraisal process for second-hand electronics. It guides u
 ### 2. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/zainabayman11/ReSello-v2.git
+git clone https://github.com/RaniaMostafa0/ReSello.git
 cd ReSello-v2
 
 # Create and activate virtual environment
